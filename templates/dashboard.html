@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Keamanan Informasi</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 min-h-screen flex flex-col">
+
+    <nav class="bg-white shadow-sm px-6 py-4 flex justify-between items-center">
+        <h1 class="text-xl font-bold text-gray-800">UAS Kripto & Keamanan Informasi</h1>
+        <a href="/" class="text-sm bg-gray-600 text-white px-4 py-2 rounded-lg hover:bg-gray-700 transition">Kembali</a>
+    </nav>
+
+    <main class="flex-grow flex items-center justify-center p-6">
+        <div class="bg-white p-8 rounded-xl shadow-md max-w-2xl w-full text-center">
+            
+            <div class="w-20 h-20 bg-amber-100 text-amber-600 flex items-center justify-center rounded-full mx-auto mb-4 text-3xl">
+                <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            
+            <h2 class="text-2xl font-bold text-gray-800 mb-2">Simulasi Akses Berhasil</h2>
+            <p class="text-gray-600 mb-6">Menerima input nama: <span class="font-semibold text-blue-600">{{ username }}</span> via opsi <span class="font-semibold text-blue-600">{{ platform }}</span>.</p>
+            
+            <div class="bg-amber-50 border-l-4 border-amber-500 p-4 text-left rounded-r-lg mb-6">
+                <div class="flex items-center mb-2">
+                    <i class="fas fa-shield-alt text-amber-600 mr-2"></i>
+                    <h3 class="text-amber-800 font-bold uppercase tracking-wider text-sm">⚠️ DISCLAIMER & PERINGATAN KEAMANAN</h3>
+                </div>
+                <p class="text-amber-900 text-sm leading-relaxed">
+                    Aplikasi web ini adalah <strong>PROYEK SIMULASI AKADEMIS</strong> yang dibuat khusus untuk memenuhi tugas UAS. Website ini <strong>TIDAK</strong> menyimpan, merekam, atau memanen data pribadi Anda. Kata sandi yang dimasukkan pada halaman sebelumnya telah langsung diabaikan dan dihapus oleh sistem demi menjaga privasi dan keamanan data penguji.
+                </p>
+            </div>
+
+            <div class="border-t border-gray-200 pt-6 text-left">
+                <h3 class="text-base font-semibold text-gray-700 mb-2">Tujuan Edukasi Proyek:</h3>
+                <ul class="list-disc list-inside text-gray-600 space-y-2 text-sm">
+                    <li>Mendemonstrasikan bahaya serangan <em>Social Engineering (Phishing)</em> kepada pengguna awam.</li>
+                    <li>Mengedukasi pengguna agar selalu memeriksa keaslian nama domain (URL) sebelum memasukkan kredensial penting.</li>
+                    <li>Menerapkan prinsip kepatuhan etika (Ethical Design) di mana sistem tidak menyalahgunakan data pengguna saat pengujian.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
